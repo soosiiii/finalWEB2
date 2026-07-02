@@ -1,0 +1,22 @@
+<div class="card h-100 shadow-sm border-0">
+    <img
+        [src]="producto.imagen"
+        [alt]="producto.nombre"
+        class="card-img-top imagen-producto">
+    <div class="card-body text-center">
+        <h5 class="card-title">
+            {{ producto.nombre }}
+        </h5>
+        <p class="card-text">
+            {{ producto.descripcion }}
+        </p>
+        <h4 class="precio">
+            ${{ producto.precio }}
+        </h4>
+        <button
+            class="btn btn-primary"
+            (click)="agregar()">
+            Agregar
+        </button>
+    </div>
+</div>

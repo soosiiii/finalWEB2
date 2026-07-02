@@ -1,0 +1,20 @@
+.productos{
+    background-image:url('/fondo-inicio.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    padding:40px;
+}
+.icono-titulo{
+    width:90px;
+    margin-bottom:10px;
+}
+
+.titulo{
+    color:#1d3ea5;
+    font-weight:bold;
+    text-align:center;
+    margin-bottom:40px;
+    text-shadow:1px 1px 3px rgba(255,255,255,.8);
+}

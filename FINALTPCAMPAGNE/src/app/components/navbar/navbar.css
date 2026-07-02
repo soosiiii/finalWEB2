@@ -1,0 +1,24 @@
+.navbar{
+    background-color:#DFE7FE;
+    border-bottom:3px solid #2A469A;
+}
+
+.logo-navbar{
+    width:45px;
+    margin-right:8px;
+}
+
+.navbar-brand{
+    color:#2A469A;
+    font-weight:bold;
+    font-size:1.5rem;
+}
+
+.nav-link{
+    color:#2A469A;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#18316F;
+}

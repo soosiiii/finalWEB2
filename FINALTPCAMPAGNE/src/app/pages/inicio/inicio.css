@@ -1,0 +1,36 @@
+.inicio{
+    background-image: url('/fondo-inicio.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: rgba(255,255,255,0.75);
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 650px;
+}
+
+h1{
+    color: #2A469A;
+    font-weight: bold;
+}
+
+.lead{
+    color: #2A469A;
+}
+
+.btn-primary{
+    background-color: #2A469A;
+    border-color: #2A469A;
+}
+
+.btn-primary:hover{
+    background-color: #1F377A;
+    border-color: #1F377A;
+}

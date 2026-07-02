@@ -1,0 +1,21 @@
+<div class="productos">
+    <div class="container">
+        <h1 class="titulo text-center mb-4">
+    Nuestros Productos
+    <img
+        src="/emoji10.png"
+        alt="Gato BRU"
+        class="icono-titulo">
+        </h1>
+        <div class="row g-4">
+            @for (p of productos; track p.id){
+                <div class="col-md-4">
+                    <app-producto-card
+                        [producto]="p"
+                        (agregarAlCarrito)="onAgregar($event)">
+                    </app-producto-card>
+                </div>
+            }
+        </div>
+    </div>
+</div>

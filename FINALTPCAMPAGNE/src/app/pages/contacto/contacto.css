@@ -1,0 +1,35 @@
+.contacto{
+    background-image:url('/fondo-inicio.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.icono-titulo{
+    width:90px;
+    margin-bottom:10px;
+}
+
+.formulario{
+    max-width:700px;
+    margin:auto;
+    background:rgba(255,255,255,.82);
+    padding:40px;
+    border-radius:25px;
+}
+
+.formulario h1{
+    color:#1d3ea5;
+    font-weight:bold;
+}
+
+.form-control{
+    border-radius:12px;
+}
+
+.btn{
+    border-radius:12px;
+}

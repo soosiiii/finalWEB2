@@ -1,0 +1,53 @@
+.nosotros{
+    background-image:url('/fondo-inicio.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    padding:40px;
+}
+
+.info{
+    background:rgba(255,255,255,.82);
+    padding:35px;
+    border-radius:25px;
+}
+
+.info h2{
+    color:#1d3ea5;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.info p{
+    color:#444;
+}
+
+.foto{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.tarjeta{
+    background:rgba(255,255,255,.82);
+    padding:25px;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+.tarjeta h3{
+    color:#1d3ea5;
+    font-size:22px;
+}
+
+.tarjeta p{
+    color:#555;
+}
+
+.icono-card{
+    width:80px;
+    height:auto;
+    margin-right:8px;
+    vertical-align:middle;
+}

@@ -1,0 +1,19 @@
+.footer{
+    background-color:#DFE7FE;
+    color:#2A469A;
+    border-top:3px solid #2A469A;
+}
+
+.logo-footer{
+    width: 60px;
+    margin-right:8px;
+    vertical-align:middle;
+}
+
+h3{
+    font-weight:bold;
+}
+
+hr{
+    border-color:#2A469A;
+}
